@@ -2,7 +2,7 @@
 
 > **Official website: https://gracere.mooo.com** (WEBSITE DOWN / UNAVAILABLE)
 
-Click here for downloads >> [https://github.com/RowerStudios/Grace-RE-Envisioned/releases]
+Click here for downloads >> [Releases](https://github.com/RowerStudios/Grace-RE-Envisioned/releases)
 
 READ TERMS OF SERVICE BEFORE CONTINUING!
 
